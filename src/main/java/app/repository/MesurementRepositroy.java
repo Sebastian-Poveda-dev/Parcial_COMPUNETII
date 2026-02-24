@@ -12,5 +12,6 @@ public interface MesurementRepositroy {
     Mesurement getMesurementById(int id);
     List<Mesurement> getAllMesurement();
     void delete(Mesurement mesurement);
+    boolean existsTimeStamp(Mesurement mesurement);
 
 }

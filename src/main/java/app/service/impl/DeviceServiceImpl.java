@@ -5,14 +5,16 @@ import app.entity.Mesurement;
 import app.repository.DeviceRepository;
 import app.service.DeviceService;
 import org.springframework.beans.factory.annotation.Qualifier;
+import org.springframework.stereotype.Repository;
 
 import java.util.List;
 
+@Repository
 public class DeviceServiceImpl implements DeviceService {
 
     private DeviceRepository deviceRepository;
 
-    public DeviceServiceImpl(@Qualifier("deviceRepositoryImpl") DeviceRepository deviceRepository) {}
+
 
     @Override
     public void saveDevice(Device device) {

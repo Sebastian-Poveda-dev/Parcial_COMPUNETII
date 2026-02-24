@@ -110,4 +110,8 @@ public class Device {
     public void setMesurementList(List<Mesurement> mesurementList) {
         this.mesurementList = mesurementList;
     }
+
+    public void addMeasurement(Mesurement mesurement) {
+        mesurementList.add(mesurement);
+    }
 }

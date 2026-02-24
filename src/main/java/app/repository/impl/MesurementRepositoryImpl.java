@@ -52,4 +52,14 @@ public class MesurementRepositoryImpl implements MesurementRepositroy {
             }
         }
     }
+
+    @Override
+    public boolean existsTimeStamp(Mesurement mesurement) {
+        for (Mesurement m: mesurements) {
+            if (mesurement.getId() == m.getId()) {
+                return true;
+            }
+        }
+        return false;
+    }
 }
