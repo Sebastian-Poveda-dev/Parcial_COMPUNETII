@@ -1,5 +1,8 @@
 package app.entity;
 
+import java.util.ArrayList;
+import java.util.List;
+
 public class Device {
     private Integer id;
     private String name;
@@ -10,6 +13,8 @@ public class Device {
     private long samplingPeriod;
     private long timeTolerance;
     private String unit;
+
+    private List<Mesurement> mesurementList = new ArrayList<>();
 
     public Device(Integer id, String name, String serialNumber, String type, double maxValue, double minValue,
                   long samplingPeriod, long timeTolerance, String unit) {
@@ -96,5 +101,13 @@ public class Device {
 
     public void setUnit(String unit) {
         this.unit = unit;
+    }
+
+    public List<Mesurement> getMesurementList() {
+        return mesurementList;
+    }
+
+    public void setMesurementList(List<Mesurement> mesurementList) {
+        this.mesurementList = mesurementList;
     }
 }
