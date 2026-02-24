@@ -7,9 +7,11 @@ import app.repository.MesurementRepositroy;
 import app.repository.impl.DeviceRepositoryImpl;
 import app.service.MesurementService;
 import org.springframework.beans.factory.annotation.Qualifier;
+import org.springframework.stereotype.Service;
 
 import java.util.List;
 
+@Service
 public class MesurementServiceImpl implements MesurementService {
 
     private MesurementRepositroy mesurementRepositroy;

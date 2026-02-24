@@ -46,4 +46,9 @@ public class Mesurement {
     public void setDeviceId(Integer deviceId) {
         this.deviceId = deviceId;
     }
+
+    @Override
+    public String toString() {
+        return "Device ID:" + deviceId + " Timestamp:" + timestamp + " Value:" + value;
+    }
 }

@@ -12,6 +12,22 @@ public class DeviceRepositoryImpl implements DeviceRepository {
 
     // SE OBVIAN MÉTODOS COMO EXIST PUES NO SON NECESARIOS PARA LO QUE SE PIDE
 
+    public DeviceRepositoryImpl() {
+        Device newDevice = new Device();
+        newDevice.setId(1);
+        newDevice.setName("Sensor");
+        newDevice.setSerialNumber("A2C");
+        newDevice.setType("Domi");
+        newDevice.setMaxValue(10000);
+        newDevice.setMinValue(0);
+        newDevice.setSamplingPeriod(100);
+        newDevice.setTimeTolerance(10);
+        newDevice.setUnit("ms");
+
+        devices.add(newDevice);
+    }
+
+
 
     @Override
     public void save(Device device) {
