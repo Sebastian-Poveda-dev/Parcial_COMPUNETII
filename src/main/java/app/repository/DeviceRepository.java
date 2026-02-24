@@ -10,4 +10,5 @@ public interface DeviceRepository {
     List<Device> findAll();
     void delete(Device device);
 
+
 }

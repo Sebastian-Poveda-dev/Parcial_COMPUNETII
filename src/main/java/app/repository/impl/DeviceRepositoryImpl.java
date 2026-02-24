@@ -41,4 +41,6 @@ public class DeviceRepositoryImpl implements DeviceRepository {
             }
         }
     }
+
+
 }
